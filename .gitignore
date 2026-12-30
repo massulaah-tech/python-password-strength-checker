@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+secret.key
+encrypted_passwords.txt
+.venv/
+venv/
